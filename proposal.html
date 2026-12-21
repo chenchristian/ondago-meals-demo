@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ondago Meals — Website Plans</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;1,800;1,900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:44px;align-items:stretch}
+.plan{background:var(--ink2);border:1px solid var(--line);padding:38px;position:relative;display:flex;flex-direction:column}
+.plan.hot{border-color:var(--khaki);background:var(--ink)}
+.plan .tag{position:absolute;top:-1px;right:-1px;background:var(--khaki);color:var(--ink);font-family:var(--disp);font-weight:800;font-style:italic;text-transform:uppercase;letter-spacing:.14em;font-size:14px;padding:6px 14px}
+.plan h3{font-size:44px;color:var(--khaki)}
+.plan .sub{color:#c6cab9;margin:8px 0 22px;min-height:0}
+.price-row{display:flex;gap:34px;padding:20px 0;border-block:1px solid var(--line);margin-bottom:22px}
+.price-row div span{display:block;font-family:var(--disp);font-weight:700;text-transform:uppercase;letter-spacing:.16em;font-size:13px;color:var(--mute)}
+.price-row div strong{font-family:var(--disp);font-weight:900;font-style:italic;font-size:62px;line-height:1}
+.price-row div small{font-size:15px;color:var(--mute);font-weight:600;font-family:var(--body);font-style:normal}
+.plan ul{list-style:none;flex:1}
+.plan li{padding:9px 0 9px 28px;position:relative;border-bottom:1px solid var(--line);font-size:16px;color:#d6dac6}
+.plan li::before{content:"✓";position:absolute;left:0;color:var(--khaki);font-weight:700}
+.addon{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center;margin-top:24px;padding:30px;border:1px dashed var(--khaki)}
+.addon h3{font-size:38px;margin:6px 0 8px}
+.addon p{color:#c6cab9}.addon a{color:var(--khaki)}
+.fees{list-style:none}
+.fees li{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid var(--line);color:#d6dac6}
+.fees li b{font-family:var(--disp);font-weight:800;font-style:italic;font-size:22px;color:var(--khaki)}
+@media(max-width:900px){.addon{grid-template-columns:1fr}}
+.note{color:var(--mute);font-size:14.5px;margin-top:26px;max-width:70ch}
+@media(max-width:900px){.plans{grid-template-columns:1fr}.price-row{gap:22px}}
+</style>
+</head>
+<body>
+<header class="hero" style="padding:70px 0 56px"><div class="wrap" style="grid-template-columns:1fr">
+  <div>
+    <div class="eyebrow">Ondago Meals · Website options</div>
+    <h1 class="disp" style="font-size:clamp(56px,8vw,104px)">Two ways<br><em>to launch.</em></h1>
+  </div>
+</div></header>
+
+<section style="padding:70px 0"><div class="wrap">
+  <div class="plans" style="margin-top:0">
+    <article class="plan">
+      <h3 class="disp">Website</h3>
+      <p class="sub">Your menu and pricing. Orders go to your Instagram DMs.</p>
+      <div class="price-row"><div><span>One-time</span><strong>$240</strong></div><div><span>Hosting</span><strong>$30<small>/mo</small></strong></div></div>
+      <ul>
+        <li>Custom branded website</li>
+        <li>Menu, packs and bulk protein</li>
+        <li>Order builder that sends to Instagram</li>
+        <li>Hosting and updates</li>
+      </ul>
+    </article>
+
+    <article class="plan hot">
+      <span class="tag">Most complete</span>
+      <h3 class="disp">Website + Ordering</h3>
+      <p class="sub">Customers order on the site. You manage it all in one place.</p>
+      <div class="price-row"><div><span>One-time</span><strong>$540</strong></div><div><span>Monthly</span><strong>$50<small>/mo</small></strong></div></div>
+      <ul>
+        <li>Everything in Website</li>
+        <li>Online ordering with confirmation emails</li>
+        <li>Customer sign-ups and saved orders</li>
+        <li>Your own order dashboard</li>
+      </ul>
+    </article>
+  </div>
+
+  <div class="addon">
+    <div>
+      <div class="eyebrow">Optional add-on · Website + Ordering</div>
+      <h3 class="disp">Online card payments</h3>
+      <p>Let customers pay when they order, using <a href="https://stripe.com/us/payments/pricing" target="_blank" rel="noopener">Stripe</a>. No extra charge from me. Stripe's fees come out of each payment.</p>
+    </div>
+    <ul class="fees">
+      <li>Card payments<b>2.9% + $0.30</b></li>
+      <li>Disputes<b>$15 each</b></li>
+      <li>Example: $150 order<b>$4.65 fee</b></li>
+    </ul>
+  </div>
+  <p class="note">Without this add-on, payments stay as they are today (Zelle or Apple Pay). Stripe's rates are theirs and can change.</p>
+</div></section>
+
+<div class="cta-band"><div class="wrap">
+  <h2 class="disp">Ready when you are.</h2>
+  <p>Reply and tell me which option fits.</p>
+</div></div>
+<footer><div class="wrap"><div><a class="logo" href="#">Ondago <b>Meals</b></a></div></div></footer>
+</body>
+</html>

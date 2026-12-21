@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ondago Meals — Brand Board (concept)</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;1,800;1,900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+section{padding:76px 0}
+.hd{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:38px}
+.hd h2{font-size:clamp(38px,5vw,60px);margin:0}
+.hd span{color:var(--mute);font-size:14px;max-width:44ch}
+.mark{display:grid;grid-template-columns:1.3fr 1fr;gap:20px}
+.tile{display:grid;place-items:center;padding:56px 20px;min-height:260px;position:relative;text-align:center}
+.tile small{position:absolute;left:14px;bottom:10px;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;opacity:.75}
+.lock{font-family:var(--disp);font-weight:900;font-style:italic;text-transform:uppercase;line-height:.9;letter-spacing:.005em}
+.lock b{font-weight:900}
+.lock em{display:block;font-family:var(--body);font-style:normal;font-weight:600;letter-spacing:.46em;font-size:.15em;margin-top:.5em;padding-left:.46em}
+.l-xl{font-size:clamp(60px,9vw,118px)}.l-m{font-size:54px}.l-s{font-size:34px}
+.on-olive{background:var(--olive);color:var(--ink)}.on-olive b{color:var(--khaki)}.on-olive em{color:var(--ink)}
+.on-ink{background:var(--ink);color:var(--cream);border:1px solid var(--line)}.on-ink b{color:var(--khaki)}.on-ink em{color:var(--mute)}
+.on-khaki{background:var(--khaki);color:var(--ink)}.on-khaki b{color:var(--olive-d)}.on-khaki em{color:var(--ink)}
+.on-cream{background:var(--cream);color:var(--ink)}.on-cream b{color:var(--olive)}.on-cream em{color:var(--olive-d)}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:14px}
+.grid4 .tile{min-height:170px;padding:30px 10px}
+.cur{display:grid;grid-template-columns:200px 1fr;gap:26px;align-items:center;margin-top:20px;padding:20px;border:1px solid var(--line);background:var(--ink2)}
+.cur img{width:200px;height:200px;border-radius:50%;object-fit:cover}
+.cur p{color:#c6cab9;font-size:15.5px}
+.cur p b{color:var(--cream)}
+.pal{display:grid;grid-template-columns:2fr 2fr 1.3fr 1.3fr 1.1fr;gap:0;border:1px solid var(--line)}
+.sw{min-height:290px;padding:18px;display:flex;flex-direction:column;justify-content:flex-end;font-size:13.5px}
+.sw h4{font-family:var(--disp);font-weight:800;font-style:italic;text-transform:uppercase;font-size:27px;line-height:1}
+.sw p{opacity:.85;margin-top:5px;line-height:1.4}
+.sw code{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;display:block;margin-top:8px;opacity:.9}
+.s-olive{background:var(--olive);color:var(--ink)}.s-khaki{background:var(--khaki);color:var(--ink)}.s-ink{background:var(--ink);color:var(--cream)}.s-deep{background:var(--olive-d);color:var(--cream)}.s-cream{background:var(--cream);color:var(--ink)}
+.pairs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:14px}
+.pair{padding:22px;font-family:var(--disp);font-weight:800;font-style:italic;text-transform:uppercase;font-size:30px;line-height:1}
+.pair small{display:block;font-family:var(--body);font-style:normal;font-weight:500;text-transform:none;font-size:12.5px;margin-top:8px;opacity:.85}
+.type{display:grid;grid-template-columns:1.2fr 1fr;gap:20px}
+.tbox{border:1px solid var(--line);padding:32px;background:var(--ink2)}
+.tbox .big{font-size:clamp(60px,8vw,104px)}
+.tbox .meta{color:var(--mute);font-size:13.5px;margin-top:12px}
+.tbox p.bd{font-size:19px;color:#d7dacb;margin-top:12px}
+.voice{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.voice div{border:1px solid var(--line);padding:24px;background:var(--ink2)}
+.voice h4{font-family:var(--disp);font-weight:800;font-style:italic;text-transform:uppercase;font-size:23px;color:var(--khaki);margin-bottom:8px}
+.voice p{color:#c6cab9;font-size:15.5px}
+.lines{margin-top:26px;display:grid;gap:10px}
+.lines div{font-family:var(--disp);font-weight:800;font-style:italic;text-transform:uppercase;font-size:clamp(28px,4vw,44px);border-bottom:1px solid var(--line);padding-bottom:10px}
+.lines div span{color:var(--khaki)}
+.photos{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.photos img{width:100%;aspect-ratio:4/5;object-fit:cover;border:1px solid var(--line)}
+.ui{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.ui .pack{margin:0}
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.rule{border:1px solid var(--line);padding:22px;font-size:15.5px;color:#cfd3c2;background:var(--ink2)}
+.rule h4{font-family:var(--disp);font-weight:800;font-style:italic;text-transform:uppercase;font-size:22px;margin-bottom:8px}
+.rule.do h4{color:var(--khaki)}.rule.dont h4{color:#e59a7d}
+@media(max-width:900px){.mark,.type,.ui,.rules,.voice{grid-template-columns:1fr}.grid4,.pairs,.photos{grid-template-columns:1fr 1fr}.pal{grid-template-columns:1fr 1fr}.sw{min-height:170px}.cur{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="draft">Concept brand board — a refinement of the Ondago Meals identity, built from your existing logo and Instagram.</div>
+
+<header class="hero" style="padding:80px 0 70px"><div class="wrap">
+  <div>
+    <div class="eyebrow">Brand board · concept v1</div>
+    <h1 class="disp">Ondago<br><em>Meals.</em></h1>
+    <p class="lead">Your logo already has the right bones: heavy, forward-leaning and unmistakably athletic. This board keeps your olive, khaki and black and turns them into a system you can use on the website, menu cards, packaging and Instagram.</p>
+  </div>
+  <div class="tile on-ink" style="min-height:340px"><div class="lock l-xl">Ondago<br><b>Meals</b><em>FUEL YOUR JOURNEY</em></div></div>
+</div></header>
+
+<section><div class="wrap">
+  <div class="hd"><h2 class="disp">01 · Logo</h2><span>Same wordmark and tagline, sampled directly from your profile mark. We tightened the lockup and defined where it goes.</span></div>
+  <div class="mark">
+    <div class="tile on-olive"><div class="lock l-xl">Ondago <b>Meals</b><em>FUEL YOUR JOURNEY</em></div><small>Primary · on olive</small></div>
+    <div class="tile on-khaki"><div class="lock l-m">Ondago<br><b>Meals</b><em>FUEL YOUR JOURNEY</em></div><small>Stacked · on khaki</small></div>
+  </div>
+  <div class="grid4">
+    <div class="tile on-ink"><div class="lock l-s">Ondago <b>Meals</b></div><small>On black</small></div>
+    <div class="tile on-cream"><div class="lock l-s">Ondago <b>Meals</b></div><small>On cream</small></div>
+    <div class="tile on-olive"><div class="lock l-s" style="font-size:64px">O<b>M</b></div><small>Monogram · profile / sticker</small></div>
+    <div class="tile on-ink"><div class="lock l-s" style="font-size:64px">O<b>M</b></div><small>Monogram · on black</small></div>
+  </div>
+  <div class="cur">
+    <img src="photos/current-logo.jpg" alt="Current Ondago Meals profile mark">
+    <p><b>Where we started.</b> This is the current mark from your Instagram: black ONDAGO and khaki MEALS on a flat olive field. Nothing here changes the idea. The brand board just locks in the exact colors, adds a stacked version and a monogram for small spaces, and sets rules for contrast.</p>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="hd"><h2 class="disp">02 · Color</h2><span>Olive and khaki are sampled from your logo file. Black and cream were added to give the palette room to breathe.</span></div>
+  <div class="pal">
+    <div class="sw s-olive"><h4>Ondago Olive</h4><p>Primary. Logo field, hero backgrounds, packaging.</p><code>#607049 · RGB 96 112 73</code></div>
+    <div class="sw s-khaki"><h4>Field Khaki</h4><p>The "MEALS" color. Highlights, prices, buttons.</p><code>#BDB971 · RGB 189 185 113</code></div>
+    <div class="sw s-ink"><h4>Ink Black</h4><p>The "ONDAGO" color. Text and dark sections.</p><code>#0B0B0A · RGB 11 11 10</code></div>
+    <div class="sw s-deep"><h4>Deep Olive</h4><p>Depth for panels and hover states.</p><code>#4B5A37 · RGB 75 90 55</code></div>
+    <div class="sw s-cream"><h4>Bone</h4><p>Text on dark, print backgrounds.</p><code>#F2EFE3 · RGB 242 239 227</code></div>
+  </div>
+  <h3 class="disp" style="font-size:28px;margin:44px 0 0">Approved pairings</h3>
+  <div class="pairs">
+    <div class="pair s-olive">Black on olive<small>Headlines, logo</small></div>
+    <div class="pair s-ink" style="color:var(--khaki);border:1px solid var(--line)">Khaki on black<small>Prices, accents (strong contrast)</small></div>
+    <div class="pair s-khaki">Black on khaki<small>Buttons, banners, tickers</small></div>
+    <div class="pair s-deep">Bone on deep olive<small>Body text on olive panels</small></div>
+  </div>
+  <p style="color:var(--mute);font-size:14px;margin-top:16px">Note: khaki on olive is the logo's own pairing and works at large sizes. For small text on olive, use black or bone instead.</p>
+</div></section>
+
+<section><div class="wrap">
+  <div class="hd"><h2 class="disp">03 · Type</h2><span>Heavy italic condensed for anything loud. A clean grotesque for everything you read.</span></div>
+  <div class="type">
+    <div class="tbox"><div class="disp big">Fuel your <span style="color:var(--khaki)">journey.</span></div><p class="meta">Display · Barlow Condensed ExtraBold Italic, uppercase · matches the slanted wordmark</p></div>
+    <div class="tbox"><h4 class="disp" style="font-size:34px;color:var(--khaki)">Lean Pack</h4><p class="bd">Chicken, rice and broccoli. Portioned, packed and ready for Saturday pickup in Hayward or Oakland.</p><p class="meta">Text · Barlow Regular / Medium / SemiBold · 16–18px body</p></div>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="hd"><h2 class="disp">04 · Voice</h2><span>Short, direct, coach-in-your-corner. Never preachy about diet.</span></div>
+  <div class="voice">
+    <div><h4>Athletic</h4><p>Talk about training, weeks and results. Speak to runners, lifters and anyone chasing a goal.</p></div>
+    <div><h4>Straightforward</h4><p>Say the price, the pack and the pickup day. No fine print, no filler.</p></div>
+    <div><h4>Rooted</h4><p>Bay Area, halal, made in small batches. Proud of where the food comes from.</p></div>
+  </div>
+  <div class="lines">
+    <div>Fuel your <span>journey.</span></div>
+    <div>Prep once. <span>Train all week.</span></div>
+    <div>Just call me the <span>protein plug.</span></div>
+    <div>Eat like <span>you train.</span></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="hd"><h2 class="disp">05 · Photography</h2><span>Overhead, dense, colorful trays. Rice, broccoli, grilled protein, sauce cup. Natural light, no heavy filters.</span></div>
+  <div class="photos">
+    <img src="photos/hero-grid.jpg" alt="Meal prep trays">
+    <img src="photos/box-cards.jpg" alt="Meal boxes with Ondago card">
+    <img src="photos/tray-labels.jpg" alt="Labeled meal trays">
+    <img src="photos/bulk-pound.jpg" alt="Bulk protein">
+  </div>
+  <p style="color:var(--mute);font-size:14px;margin-top:14px">These are pulled from Instagram at low resolution. A short shoot of the finished trays at higher quality would lift the whole brand.</p>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="hd"><h2 class="disp">06 · In use</h2><span>How the system looks on the website.</span></div>
+  <div class="ui">
+    <article class="pack" style="background:var(--ink)"><h3 class="disp">Bulk Pack</h3><p class="spec"><b>5–6 oz</b> protein · <b>1 cup</b> carb · veggie</p>
+      <ul class="tiers"><li><span>5 pack</span><strong>$90</strong></li><li><span>10 pack</span><strong>$160</strong></li><li><span>15 pack</span><strong>$210</strong></li></ul></article>
+    <div>
+      <div class="cta-row" style="margin-bottom:22px"><a class="btn" href="#">Build your order</a><a class="btn ghost" href="#">See the menu</a></div>
+      <div class="plist" style="margin-bottom:18px"><h4>Protein options</h4><ul><li>BBQ Chicken</li><li>Chicken Breast</li><li class="prem">Salmon</li><li class="prem">Tri Tip</li></ul></div>
+      <div class="tile on-khaki" style="padding:22px;min-height:0"><div class="lock" style="font-size:34px">Order by Thursday <b>8pm</b></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="hd"><h2 class="disp">07 · Quick rules</h2></div>
+  <div class="rules">
+    <div class="rule do"><h4>Do</h4>Keep ONDAGO in black or bone and MEALS in khaki or deep olive. Leave clear space around the logo equal to the height of the "O". Use olive as the main brand field.</div>
+    <div class="rule dont"><h4>Don't</h4>Stretch, recolor or outline the wordmark. Put khaki text on cream or white. Set small body text in khaki on olive.</div>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><div><a class="logo" href="index.html">Ondago <b>Meals</b></a><p style="margin-top:10px">Concept brand board · v1</p></div><div><a href="index.html">View the website draft →</a></div></div></footer>
+</body>
+</html>

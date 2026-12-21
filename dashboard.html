@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Owner Dashboard · Ondago Meals</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;1,800;1,900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+body{font-size:15.5px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid var(--line);gap:16px;flex-wrap:wrap}
+.top .who{color:var(--mute);font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0}
+.stat{background:var(--ink2);border:1px solid var(--line);padding:20px}
+.stat span{font-family:var(--disp);font-weight:700;text-transform:uppercase;letter-spacing:.16em;font-size:13px;color:var(--mute)}
+.stat strong{display:block;font-family:var(--disp);font-weight:900;font-style:italic;font-size:54px;line-height:1.05;color:var(--khaki)}
+.cols{display:grid;grid-template-columns:1fr 320px;gap:20px;align-items:start}
+.card{background:var(--ink2);border:1px solid var(--line);padding:22px}
+.card h3{font-family:var(--disp);font-weight:800;font-style:italic;text-transform:uppercase;font-size:24px;margin-bottom:14px}
+.tabs{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+.tabs span{border:1px solid var(--line);padding:8px 16px;font-weight:600;font-size:14px}
+.tabs span.on{background:var(--khaki);color:var(--ink);border-color:var(--khaki)}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th{text-align:left;font-family:var(--disp);text-transform:uppercase;letter-spacing:.12em;font-size:12.5px;color:var(--mute);padding:8px;border-bottom:1px solid var(--line)}
+td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td small{display:block;color:var(--mute);font-size:12.5px}
+.pill{display:inline-block;padding:3px 11px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.p-new{background:var(--khaki);color:var(--ink)}.p-paid{background:var(--olive);color:var(--cream)}.p-ready{background:#d9d3a3;color:var(--ink)}.p-done{background:#2c2c2a;color:#aaa}
+.prep{list-style:none}
+.prep li{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-weight:600}
+.prep li b{font-family:var(--disp);font-style:italic;font-weight:900;font-size:24px;color:var(--khaki)}
+@media(max-width:900px){.stats{grid-template-columns:1fr 1fr}.cols{grid-template-columns:1fr}.card{overflow-x:auto}}
+</style>
+</head>
+<body>
+<div class="draft">Concept draft — sample dashboard with sample content. <a href="index.html" style="color:var(--ink);font-weight:700;margin-left:6px">Back to the site →</a></div>
+<div class="wrap">
+  <div class="top">
+    <a class="logo" href="index.html">Ondago <b>Meals</b><small>OWNER DASHBOARD</small></a>
+    <div class="who">This week · Order cutoff Thursday 8pm</div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><span>Orders</span><strong>12</strong></div>
+    <div class="stat"><span>Meals to prep</span><strong>118</strong></div>
+    <div class="stat"><span>Revenue</span><strong>$1,874</strong></div>
+    <div class="stat"><span>Awaiting payment</span><strong>3</strong></div>
+  </div>
+
+  <div class="cols">
+    <div class="card">
+      <h3>Orders</h3>
+      <div class="tabs"><span class="on">All</span><span>New</span><span>Paid</span><span>Ready</span><span>Picked up</span><span>Customers</span></div>
+      <table>
+        <tr><th>Order</th><th>Customer</th><th>Meals</th><th>Pickup</th><th>Total</th><th>Status</th></tr>
+        <tr><td><b>#1047</b><small>Today, 2:14 pm</small></td><td>Alex M.<small>alex@example.com</small></td><td>10 Bulk<small>4 BBQ Chicken, 2 Tri Tip, 2 Salmon, 2 Shrimp</small></td><td>Hayward<small>Saturday</small></td><td><b>$166</b></td><td><span class="pill p-new">New</span></td></tr>
+        <tr><td><b>#1046</b><small>Today, 11:02 am</small></td><td>Aisha K.<small>aisha.k@example.com</small></td><td>10 Lean<small>6 Chicken Breast, 4 Shrimp</small></td><td>Oakland<small>Sunday</small></td><td><b>$154</b></td><td><span class="pill p-paid">Paid</span></td></tr>
+        <tr><td><b>#1045</b><small>Yesterday</small></td><td>Marcus T.<small>marcus.t@example.com</small></td><td>15 Bulk<small>6 BBQ Chicken, 5 Tri Tip, 4 Salmon</small></td><td>Hayward<small>Saturday</small></td><td><b>$219</b></td><td><span class="pill p-paid">Paid</span></td></tr>
+        <tr><td><b>#1044</b><small>Yesterday</small></td><td>Jordan L.<small>jordan.l@example.com</small></td><td>10 Bulk<small>5 Ground Turkey, 5 BBQ Chicken</small></td><td>Delivery<small>Saturday</small></td><td><b>$160</b></td><td><span class="pill p-ready">Ready</span></td></tr>
+        <tr><td><b>#1043</b><small>Mon</small></td><td>Samir H.<small>samir.h@example.com</small></td><td>5 Lean<small>3 BBQ Chicken, 2 Salmon</small></td><td>Hayward<small>Saturday</small></td><td><b>$82</b></td><td><span class="pill p-new">New</span></td></tr>
+        <tr><td><b>#1042</b><small>Mon</small></td><td>Kevin W.<small>kevin.w@example.com</small></td><td>15 Lean<small>8 Chicken Breast, 4 Turkey, 3 Shrimp</small></td><td>Oakland<small>Saturday</small></td><td><b>$203</b></td><td><span class="pill p-done">Picked up</span></td></tr>
+      </table>
+    </div>
+    <div>
+      <div class="card"><h3>Prep list</h3>
+        <ul class="prep"><li>BBQ Chicken<b>31</b></li><li>Chicken Breast<b>24</b></li><li>Ground Turkey<b>16</b></li><li>Tri Tip<b>14</b></li><li>Salmon<b>18</b></li><li>Shrimp<b>15</b></li></ul>
+        <p style="color:var(--mute);font-size:13px;margin-top:12px">Total meals per protein for the week. Your shopping and cooking list.</p></div>
+      <div class="card" style="margin-top:14px"><h3>Pickup split</h3>
+        <ul class="prep"><li>Hayward · Saturday<b>5</b></li><li>Oakland · Sunday<b>3</b></li><li>Oakland · Saturday<b>2</b></li><li>Delivery<b>2</b></li></ul></div>
+    </div>
+  </div>
+  <div style="height:70px"></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Order · Ondago Meals</title>
+<meta name="description" content="Halal meal prep for athletes in the Bay Area. Lean and Bulk packs from $80, bulk protein by the pound. Pickup in Hayward and Oakland.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;1,800;1,900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="draft">Concept draft — demo order page with sample content.</div>
+<nav><div class="wrap">
+  <a class="logo" href="index.html">Ondago <b>Meals</b><small>FUEL YOUR JOURNEY</small></a>
+  <ul>
+    <li><a href="index.html#menu">Menu</a></li>
+    <li><a href="index.html#bulk">Bulk Protein</a></li>
+    <li><a href="index.html#how">How It Works</a></li>
+    <li><a class="btn" href="#order">Order</a></li>
+  </ul>
+</div></nav>
+<section id="order" style="padding-top:60px"><div class="wrap">
+  <div class="eyebrow">Build your order</div>
+  <h2 class="disp">Your week,<br>your macros.</h2>
+  <p class="lead">Put your pack together below. Place your order and we will email you a confirmation. Payment by Zelle or Apple Pay is confirmed after you order.</p>
+
+  <div class="order">
+    <div>
+      <div class="panel">
+        <h4><i>1</i> Pick a pack</h4>
+        <div class="seg" id="segPack">
+          <button data-v="lean" class="on">Lean<small>3–4 oz protein</small></button>
+          <button data-v="leanbulk">Lean Bulk<small>we confirm price</small></button>
+          <button data-v="bulk">Bulk<small>5–6 oz protein</small></button>
+        </div>
+        <div class="seg" id="segSize" style="margin-top:10px">
+          <button data-v="5">5 pack</button>
+          <button data-v="10" class="on">10 pack</button>
+          <button data-v="15">15 pack</button>
+        </div>
+      </div>
+      <div class="panel">
+        <h4><i>2</i> Choose proteins</h4>
+        <div id="prots"></div>
+        <p class="count" id="count"></p>
+      </div>
+      <div class="panel">
+        <h4><i>3</i> Pickup or delivery</h4>
+        <div class="seg" id="segFul">
+          <button data-v="Pickup – Hayward" class="on">Pickup<small>Hayward</small></button>
+          <button data-v="Pickup – Oakland">Pickup<small>Oakland</small></button>
+          <button data-v="Delivery (extra fee)">Delivery<small>Union City – Oakland</small></button>
+        </div>
+        <div class="seg" id="segDay" style="margin-top:10px">
+          <button data-v="Saturday" class="on">Saturday</button>
+          <button data-v="Sunday">Sunday</button>
+        </div>
+        <div class="fields">
+          <input type="text" id="name" placeholder="Full name" autocomplete="name">
+          <input type="text" id="email" placeholder="Email" autocomplete="email">
+          <input type="text" id="phone" placeholder="Phone (optional)" autocomplete="tel">
+          <label class="chk"><input type="checkbox" checked> Create an account so I can reorder in one tap</label>
+        </div>
+      </div>
+    </div>
+
+    <aside class="sum">
+      <h4>Order summary</h4>
+      <dl>
+        <div><dt>Pack</dt><dd id="sPack"></dd></div>
+        <div><dt>Proteins</dt><dd id="sProt"></dd></div>
+        <div><dt>Fulfillment</dt><dd id="sFul"></dd></div>
+      </dl>
+      <div class="total"><span>Estimated total</span><strong id="sTotal">$150</strong></div>
+      <p class="note" id="sNote">Premium proteins (salmon, shrimp, tri tip) are +$1 each. Delivery fee is confirmed after you order.</p>
+      <button class="btn" id="place">Place order</button>
+      <p class="toast" id="toast"></p>
+    </aside>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><div><a class="logo" href="index.html">Ondago <b>Meals</b></a></div><div><p>Order Mon–Thu · Pickup Sat/Sun</p></div></div></footer>
+<script src="app.js"></script>
+</body>
+</html>
